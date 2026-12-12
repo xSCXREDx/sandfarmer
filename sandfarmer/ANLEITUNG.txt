@@ -1,0 +1,16 @@
+SandFarmer - fertige .jar bauen lassen (ohne etwas zu installieren)
+
+1. Gratis-Account auf github.com erstellen und oben rechts "+" -> "New repository" (Name egal, Public).
+2. Im neuen Repo "uploading an existing file" klicken und den KOMPLETTEN INHALT dieses
+   entpackten Ordners hochziehen (auch den versteckten Ordner ".github").
+   Tipp: Falls ".github" nicht mit hochgeladen wird, in GitHub "Add file -> Create new file"
+   waehlen, als Namen  .github/workflows/build.yml  eingeben und den Inhalt der Datei einfuegen.
+3. Auf "Commit changes" klicken.
+4. Oben auf den Reiter "Actions" gehen -> der Lauf "Build Mod" startet automatisch (dauert ca. 3-5 Min).
+5. Wenn er gruen ist: auf den Lauf klicken, unten unter "Artifacts" -> "SandFarmer-Mod" herunterladen.
+6. ZIP entpacken -> sandfarmer-1.1.0.jar in den mods-Ordner legen.
+
+Benoetigt im Spiel: Minecraft 1.21.11, Fabric Loader 0.18.1+ und die Fabric API (1.21.11).
+Ein/Aus im Spiel: Taste R (in den Steuerungs-Einstellungen aenderbar).
+
+Schlaegt der Build fehl: den Fehlertext aus dem Actions-Log kopieren und mir schicken.

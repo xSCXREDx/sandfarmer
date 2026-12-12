@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "sandfarmer",
+  "version": "1.1.0",
+  "name": "SandFarmer",
+  "description": "Farmt automatisch Sand, nutzt /rtp wenn keiner in der Nähe ist und repariert die Schaufel mit XP-Flaschen.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.sandfarmer.SandFarmerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
